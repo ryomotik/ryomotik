@@ -29,7 +29,7 @@
 ## Battle log
 
 <p>
-<img src="https://github-readme-stats.vercel.app/api?username=ryomotik&show_icons=true&hide_border=true&bg_color=262A3A&title_color=F4F5FA&icon_color=F2A33A&text_color=AEB4CC&border_radius=5" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=ryomotik&show_icons=true&hide_rank=true&hide_border=true&bg_color=262A3A&title_color=F4F5FA&icon_color=F2A33A&text_color=AEB4CC&border_radius=5" height="165" alt="GitHub stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ryomotik&layout=compact&hide_border=true&bg_color=262A3A&title_color=F4F5FA&text_color=AEB4CC&border_radius=5" height="165" alt="Top languages" />
 </p>
 
