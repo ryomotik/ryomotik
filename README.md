@@ -26,6 +26,24 @@
 <a href="https://www.youtube.com/watch?v=6Y1swEeFwYo"><img src="assets/player.svg" width="415" alt="Play Swordland by Yuki Kajiura on YouTube" /></a>
 </p>
 
+## Safe zone
+
+<p>
+<img src="assets/kirito-asleep.jpg" width="100%" alt="Kirito asleep in a rocking chair by the stove" />
+</p>
+
+<p>
+<em>"A solo player relies on no one.<br/>You fight alone, survive alone, and carve your own path through the dungeon floors."</em>
+<br/>
+Одиночка не ждёт помощи.<br/>Ты сражаешься один, выживаешь один и сам прорубаешь себе дорогу сквозь этажи.
+</p>
+
+<p>
+<em>"There is no restart button. That's why I keep swinging my twin blades until the final floor falls."</em>
+<br/>
+Кнопки перезапуска нет. Вот почему я буду рубить парными клинками, пока не падёт последний этаж.
+</p>
+
 ## Battle log
 
 <p>
