@@ -33,15 +33,19 @@
 </p>
 
 <p>
-<em>"A solo player relies on no one.<br/>You fight alone, survive alone, and carve your own path through the dungeon floors."</em>
+<em>"Levels are just numbers. In this world, strength is just an illusion.<br/>There are more important things."</em>
 <br/>
-Одиночка не ждёт помощи.<br/>Ты сражаешься один, выживаешь один и сам прорубаешь себе дорогу сквозь этажи.
+Уровни — это просто цифры. Сила в этом мире — лишь иллюзия. Есть вещи поважнее.
+<br/>
+<b>Kirito</b>
 </p>
 
 <p>
-<em>"There is no restart button. That's why I keep swinging my twin blades until the final floor falls."</em>
+<em>"I'd rather trust and regret than doubt and regret."</em>
 <br/>
-Кнопки перезапуска нет. Вот почему я буду рубить парными клинками, пока не падёт последний этаж.
+Лучше поверить и пожалеть, чем сомневаться и пожалеть.
+<br/>
+<b>Kirito</b>
 </p>
 
 ## Battle log
@@ -56,9 +60,11 @@
 </p>
 
 <p>
-<em>"Levels are just numbers. In this world, your strength is determined by the strength of your will."</em>
+<em>"This may be a game, but it's not something you play."</em>
 <br/>
-Уровни — всего лишь цифры. В этом мире сила определяется силой твоей воли.
+Это игра, но в неё не играют.
+<br/>
+<b>Kayaba Akihiko</b>
 </p>
 
 <p>
